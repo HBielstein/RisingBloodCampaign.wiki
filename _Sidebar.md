@@ -76,23 +76,12 @@
 <details>
 <summary> Broad Topics </summary>
 
-  * The Void
-  * The Border-Ethereal
-  * Ethereal
-
 </details>
 &nbsp;
 
 <!-- Minor Characters -->
 <details>
 <summary> Minor Characters </summary>
-
-  * Alexis Gran
-  * Serelas Ilirya
-  * Kirshinel Garelt
-  * Jace
-  * Dahalis
-  * Scott and Bar, The Castle Guards
 
 </details>
 &nbsp;
@@ -126,4 +115,3 @@
   * [Season 2](https://github.com/shrinathrao97/HudsonCampaign/wiki/Season-2-Summary)
 
 </details>
-&nbsp;
