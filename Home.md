@@ -7,7 +7,7 @@
 ### What is this wiki?
 This wiki contains information the entire party knows, and is written by the players before it is curated by the DM for simple errors. The information presented represents events and happenings from the player's angle.
 
-Please do not put character-sensitive information in this wiki as it is public to both the DM and to the other player(s). In other words, if it's not public or well known information then do **not** put it in this wiki
+Please do not put character-sensitive information in this wiki as it is public to both the DM and to the other player(s). In other words, if it's not public or well known information then do **not** put it in this wiki.
 <br/>
 <br/>
 
