@@ -29,44 +29,56 @@
 &nbsp;
 
 
-
-<!-- ALLY NPCs -->
+<!-- NPCs -->
 <details>
-<summary> Ally NPCs </summary>
+<summary> NPCs </summary>
+
+* Aimlen Vanderlan
+* Bralvin
+* Elendar, the Green Viper
+* Gendrick Delbin
+* Captain Teagan Gregoran
+* Sanrik
+* Sabrik
+* Harskel Goldmire
+* Juknir, the Crazed
+* Maelon Grayshadow
+* Lord Baelin Dumar
+* Malanaro
+* Orskel (Orskalavin Van Belrikis Kyro Normuntalo)
+* Kormund
+* Gringier Jeck
+* Emerald Nuriki
+* Lord Jalvis Nuriki
+* Jorven Nuriki
+* Capain Yanaril Bloodhorn
+* Belrienna Einsil
+* Drakvoral, the Malicious
+* Lord Muadib Vielnera
+* Kaevin
 
 </details>
 &nbsp;
 
-<!-- ENEMY NPCs -->
-<details>
-<summary> Enemy NPCs </summary>
 
-</details>
-&nbsp;
-
-<!-- OTHER NPCs -->
+<!-- GOALS -->
 <details>
-<summary> Other NPCs </summary>
+<summary> Goals </summary>
 
 </details>
 &nbsp;
 
 
-
-<!-- Broad Topics -->
+<!-- ITEMS -->
 <details>
-<summary> Broad Topics </summary>
+<summary> Items </summary>
+
+* Bag of Holding
+* Key Items
+* Other Loot
 
 </details>
 &nbsp;
-
-<!-- Minor Characters -->
-<details>
-<summary> Minor Characters </summary>
-
-</details>
-&nbsp;
-
 
 
 <!-- LOCATIONS -->
@@ -87,12 +99,20 @@
 &nbsp;
 
 
-
 <!-- SEASON SUMMARIES -->
 <details>
 <summary> Season Summaries </summary>
 
   * [Season 1](https://github.com/HBielstein/RisingBloodCampaign/wiki/Season-1-Summary)
   * [Season 2](https://github.com/HBielstein/RisingBloodCampaign/wiki/Season-2-Summary)
+
+</details>
+
+
+<!-- OTHER -->
+<details>
+<summary> Other </summary>
+
+  * Quotes
 
 </details>
