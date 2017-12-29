@@ -92,7 +92,7 @@
 <details>
 <summary> Season Summaries </summary>
 
-  * [Season 1](https://github.com/shrinathrao97/HudsonCampaign/wiki/Season-1-Summary)
-  * [Season 2](https://github.com/shrinathrao97/HudsonCampaign/wiki/Season-2-Summary)
+  * [Season 1](https://github.com/HBielstein/RisingBloodCampaign/wiki/Season-1-Summary)
+  * [Season 2](https://github.com/HBielstein/RisingBloodCampaign/wiki/Season-2-Summary)
 
 </details>
