@@ -107,7 +107,7 @@
   * [Season 2](https://github.com/HBielstein/RisingBloodCampaign/wiki/Season-2-Summary)
 
 </details>
-
+&nbsp;
 
 <!-- OTHER -->
 <details>
