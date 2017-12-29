@@ -21,10 +21,10 @@
 <details>
 <summary> Player Characters </summary>
 
-  * [Garent Winterwrath](https://github.com/shrinathrao97/HudsonCampaign/wiki/Garent-Winterwrath)
-  * [Karyk Lyadon](https://github.com/shrinathrao97/HudsonCampaign/wiki/Karyk-Lyadon)
-  * [Leo](https://github.com/shrinathrao97/HudsonCampaign/wiki/Leo)
-  * [Perienthus Neumonth](https://github.com/shrinathrao97/HudsonCampaign/wiki/Perienthus-Neumonth)
+  * [Garent Winterwrath](https://github.com/HBielstein/RisingBloodCampaign/wiki/Garent-Winterwrath)
+  * [Karyk Lyadon](https://github.com/HBielstein/RisingBloodCampaign/wiki/Karyk-Lyadon)
+  * [Leo Fordrin](https://github.com/HBielstein/RisingBloodCampaign/wiki/Leo-Fordrin)
+  * [Perienthus Neumonth](https://github.com/HBielstein/RisingBloodCampaign/wiki/Perienthus-Neumonth)
 </details>
 &nbsp;
 
