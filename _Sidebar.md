@@ -57,6 +57,12 @@
 * Lord Muadib Vielnera
 * Kaevin
 
+* Ned Malistar
+* 
+* Little Girl Malistar
+* Captain Verick Vanderly
+* Torgmir Dumar, Sir (Knight of House Malistar)
+
 </details>
 &nbsp;
 
